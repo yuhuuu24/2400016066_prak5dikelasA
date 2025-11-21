@@ -1,0 +1,40 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #000000; 
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+button {
+    padding: 8px 16px;
+    background-color: #fc00c5; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #00d0ff;
+}
+
+#kata {
+    font-size: 2em;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#deskripsi {
+    margin-top: 10px;
+    font-style: italic;
+}

@@ -1,0 +1,60 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #000000; 
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+input[type="number"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 8px 16px;
+    background-color: #aaff00; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #00e5ff;
+}
+
+.mulai-lagi {
+    background-color: #008CBA; 
+}
+
+.mulai-lagi:hover {
+    background-color: #0077A3;
+}
+
+.petunjuk {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.petunjuk span {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin: 0 5px;
+    background-color: #bbb; 
+    display: inline-block;
+}
